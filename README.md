@@ -52,9 +52,9 @@ def split_evenly(total_cents: int, people: int) -> list[int]: ...
 
 ## Implementation checklist
 
-- [ ] Both public tests pass when you click **Run**
-- [ ] `REFLECTION.essay` is answered
-- [ ] You click **Submit**
+- [x] Both public tests pass when you click **Run**
+- [x] `REFLECTION.essay` is answered
+- [x] You click **Submit**
 
 ---
 
