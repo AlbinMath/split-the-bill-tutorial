@@ -1,6 +1,7 @@
 # Split the Bill (Tutorial) — Submission Result
 
 - **Problem**: [Split the Bill (Tutorial)](https://leetcode.com/project/?detail=split-the-bill)
+- **Report**: [Submission Report (`exczqj`)](https://leetcode.com/project/split-the-bill/report/exczqj/)
 - **Language / Runtime**: Python 3.11
 - **Submitted**: Nov 28, 2026 at 19:40
 - **Time Spent**: 6m 46s
